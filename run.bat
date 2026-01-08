@@ -1,0 +1,2 @@
+E:\automationWorkspace\seleniumWebdriver\OpencartV01
+mvn test
